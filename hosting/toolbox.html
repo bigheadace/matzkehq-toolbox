@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MatzkeHQ Toolbox</title>
+<meta name="description" content="Install apps, debloat, tune, repair and check Windows from a single window.">
+<style>
+  :root { color-scheme: dark; --bg: #14181f; --panel: #1a1f27; --line: #3a424f; --text: #e8eaed; --muted: #a9b1bd; --accent: #fbbf4d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 56px 20px 72px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand svg { width: 44px; height: 44px; flex: none; }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.15; margin: 0; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; color: var(--accent); }
+  .lead { color: var(--muted); font-size: 1.15rem; max-width: 60ch; }
+  .command { display: flex; gap: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 10px 10px 16px; align-items: center; }
+  .command code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; font: 1rem Consolas, monospace; }
+  button { background: #f59e0b; color: #14181f; border: 0; border-radius: 6px; padding: 9px 18px; font: inherit; font-weight: 600; cursor: pointer; }
+  button:hover { background: #fbbf4d; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; margin-top: 36px; display: block; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0; color: var(--muted); }
+  a { color: var(--accent); }
+  .small { color: var(--muted); font-size: .95rem; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: 12px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="18" fill="#f59e0b"/><path d="M21 77V23h14l15 24 15-24h14v54H65V46L50 69 35 46v31z" fill="#14181f"/></svg>
+    <h1>MatzkeHQ Toolbox</h1>
+  </div>
+  <p class="lead">Install apps, debloat, tune, repair and check Windows from a single window. Open PowerShell and run:</p>
+  <div class="command"><code id="command">irm https://matzkehq.com/win | iex</code><button type="button" id="copy">Copy</button></div>
+  <p class="small">It asks for administrator rights. Nothing changes until you press a button. <a href="/win">Read the script</a> first if you like.</p>
+  <img src="/toolbox.png" width="1280" height="860" alt="The Toolbox tab, with buttons for diagnostics, cleanup, network, backup and companion tools">
+  <h2>What is inside</h2>
+  <dl>
+    <dt>Install</dt><dd>275 apps through WinGet or Chocolatey</dd>
+    <dt>Tweaks</dt><dd>127 tweaks and preferences, with presets for privacy, gaming, security and development</dd>
+    <dt>Config</dt><dd>Windows features, repairs and the classic control panels</dd>
+    <dt>Updates</dt><dd>Recommended, default or disabled Windows Update</dd>
+    <dt>Toolbox</dt><dd>Health check, security audit, cleanup, network test and backups</dd>
+    <dt>Win11 Creator</dt><dd>Your own Windows 11 ISO or USB drive</dd>
+  </dl>
+  <h2>Credits</h2>
+  <p class="small">Built on <a href="https://github.com/ChrisTitusTech/winutil">winutil</a> by Chris Titus Tech, with tweaks adapted from <a href="https://github.com/Raphire/Win11Debloat">Win11Debloat</a>, <a href="https://github.com/farag2/Sophia-Script-for-Windows">Sophia Script</a> and <a href="https://github.com/zoicware/RemoveWindowsAI">RemoveWindowsAI</a>. MIT licensed. Not affiliated with those projects or Microsoft.</p>
+</main>
+<script>
+  const button = document.getElementById("copy");
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById("command").textContent);
+      button.textContent = "Copied";
+    } catch {
+      getSelection().selectAllChildren(document.getElementById("command"));
+      button.textContent = "Press Ctrl+C";
+    }
+    setTimeout(() => { button.textContent = "Copy"; }, 2000);
+  });
+</script>
+</body>
+</html>

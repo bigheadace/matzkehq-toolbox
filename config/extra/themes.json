@@ -1,0 +1,46 @@
+{
+  "shared": {
+    "HeaderFontFamily": "Segoe UI Semibold"
+  },
+  "Light": {
+    "LinkForegroundColor": "#9A5B00",
+    "LinkHoverForegroundColor": "#6F4200",
+    "ProgressBarForegroundColor": "#C77700",
+    "ButtonBackgroundPressedColor": "#F0B24A",
+    "ButtonBackgroundSelectedColor": "#F6DDB0",
+    "AppInstallSelectedColor": "#F8E7C8",
+    "ToggleButtonOnColor": "#C77700"
+  },
+  "Dark": {
+    "AppIconShadowColor": "#FFE7BF",
+    "AppInstallUnselectedColor": "#1F242D",
+    "AppInstallHighlightedColor": "#2A313C",
+    "AppInstallSelectedColor": "#4A3A1E",
+    "ComboBoxBackgroundColor": "#262C36",
+    "LabelboxForegroundColor": "#FBBF4D",
+    "MainForegroundColor": "#E8EAED",
+    "MainBackgroundColor": "#14181F",
+    "MainGradientTopColor": "#1C222B",
+    "MainGradientBottomColor": "#101319",
+    "SurfaceBackgroundColor": "#1A1F27",
+    "LinkForegroundColor": "#FBBF4D",
+    "LinkHoverForegroundColor": "#FFE3AE",
+    "ScrollBarBackgroundColor": "#2B323D",
+    "ScrollBarHoverColor": "#3C4553",
+    "ScrollBarDraggingColor": "#B97A12",
+    "ProgressBarForegroundColor": "#F59E0B",
+    "ButtonInstallBackgroundColor": "#232932",
+    "ButtonTweaksBackgroundColor": "#232932",
+    "ButtonConfigBackgroundColor": "#232932",
+    "ButtonUpdatesBackgroundColor": "#232932",
+    "ButtonWin11ISOBackgroundColor": "#232932",
+    "ButtonAppxBackgroundColor": "#232932",
+    "ButtonBackgroundColor": "#262C36",
+    "ButtonBackgroundPressedColor": "#B97A12",
+    "ButtonBackgroundMouseoverColor": "#343C49",
+    "ButtonBackgroundSelectedColor": "#7A5210",
+    "ToggleButtonOnColor": "#F59E0B",
+    "ToolTipBackgroundColor": "#262C36",
+    "BorderColor": "#3A424F"
+  }
+}

@@ -1,0 +1,20 @@
+# Add inside the existing "matzkehq.com { ... }" block
+
+handle /win {
+	root * /srv/toolbox
+	header Content-Type "text/plain; charset=utf-8"
+	header Cache-Control "no-cache"
+	header X-Content-Type-Options "nosniff"
+	file_server
+}
+
+handle /toolbox {
+	root * /srv/toolbox
+	rewrite * /toolbox.html
+	file_server
+}
+
+handle /toolbox.png {
+	root * /srv/toolbox
+	file_server
+}

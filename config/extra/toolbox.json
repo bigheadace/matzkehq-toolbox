@@ -1,0 +1,180 @@
+{
+  "WPFToolboxTuneUp": {
+    "Content": "One-Click Tune-Up",
+    "Description": "Creates a restore point, cleans temporary files and caches, flushes DNS, trims SSDs, updates Defender definitions and finishes with a health check.",
+    "category": "1__Quick Actions", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQTuneUp",
+    "Confirm": "Run the tune-up now?\n\nIt creates a restore point, permanently deletes temporary files and caches older than one day, flushes DNS, trims SSDs and updates Defender definitions."
+  },
+  "WPFToolboxRestartExplorer": {
+    "Content": "Restart Explorer",
+    "Description": "Restarts the taskbar and File Explorer so that interface tweaks show up.",
+    "category": "1__Quick Actions", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQRestartExplorer",
+    "Confirm": "Restart Explorer?\n\nOpen File Explorer windows will close. Other apps are not affected."
+  },
+  "WPFToolboxGodMode": {
+    "Content": "All Windows Settings (God Mode)",
+    "Description": "Opens the hidden list of every Control Panel task.",
+    "category": "1__Quick Actions", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQGodMode"
+  },
+  "WPFToolboxFirmware": {
+    "Content": "Restart to BIOS / UEFI",
+    "Description": "Restarts straight into the firmware setup screen.",
+    "category": "1__Quick Actions", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQRestartFirmware",
+    "Confirm": "Restart this PC into BIOS / UEFI setup now?\n\nSave your work first."
+  },
+  "WPFToolboxRecovery": {
+    "Content": "Restart to Recovery Menu",
+    "Description": "Restarts into the Windows recovery menu, with Safe Mode, System Restore and Startup Repair.",
+    "category": "1__Quick Actions", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQRestartRecovery",
+    "Confirm": "Restart this PC into the recovery menu now?\n\nSave your work first."
+  },
+  "WPFToolboxOverview": {
+    "Content": "System Overview",
+    "Description": "Shows Windows, hardware, storage and firmware details. Changes nothing.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQSystemOverview"
+  },
+  "WPFToolboxHealth": {
+    "Content": "Health Check",
+    "Description": "Checks disks, free space, memory, drivers, crashes, updates, battery wear and pending restarts. Changes nothing.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQHealthCheck"
+  },
+  "WPFToolboxSecurity": {
+    "Content": "Security Audit",
+    "Description": "Scores this PC on Defender, firewall, encryption, Secure Boot, remote access and legacy protocols. Changes nothing.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQSecurityAudit"
+  },
+  "WPFToolboxStartup": {
+    "Content": "Startup Programs",
+    "Description": "Lists what starts with Windows, then opens the Task Manager startup page so you can turn items off.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQStartupItems"
+  },
+  "WPFToolboxErrors": {
+    "Content": "Recent Errors & Crashes",
+    "Description": "Groups the critical and error events from the last seven days. Changes nothing.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQRecentErrors"
+  },
+  "WPFToolboxBattery": {
+    "Content": "Battery Report",
+    "Description": "Creates the Windows battery report and opens it in your browser.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQBatteryReport"
+  },
+  "WPFToolboxDefenderScan": {
+    "Content": "Defender Quick Scan",
+    "Description": "Updates Microsoft Defender definitions and runs a quick scan.",
+    "category": "2__Diagnostics", "panel": "1", "Type": "Button",
+    "function": "Invoke-MHQDefenderScan"
+  },
+  "WPFToolboxCleanupPreview": {
+    "Content": "Cleanup Preview",
+    "Description": "Shows how much space Deep Cleanup would free. Deletes nothing.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQCleanupPreview"
+  },
+  "WPFToolboxCleanup": {
+    "Content": "Deep Cleanup",
+    "Description": "Deletes temporary files, crash dumps, error reports, shader caches and browser caches. Skips files in use and browsers that are open.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQCleanup",
+    "Confirm": "Permanently delete temporary files, crash dumps, error reports, shader caches and browser caches?\n\nRun Cleanup Preview first to see what this covers. Passwords, history, cookies and documents are not touched."
+  },
+  "WPFToolboxComponentStore": {
+    "Content": "Clean Up Component Store",
+    "Description": "Removes superseded Windows Update components from WinSxS with DISM. Can take several minutes.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQComponentCleanup",
+    "Confirm": "Remove superseded Windows Update components?\n\nThis can take several minutes. Updates that are already installed keep working."
+  },
+  "WPFToolboxIconCache": {
+    "Content": "Rebuild Icon & Thumbnail Cache",
+    "Description": "Fixes blank or wrong icons and thumbnails. Restarts Explorer.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQIconCacheRebuild",
+    "Confirm": "Rebuild the icon and thumbnail cache?\n\nExplorer restarts and open File Explorer windows will close."
+  },
+  "WPFToolboxStoreReset": {
+    "Content": "Reset Microsoft Store Cache",
+    "Description": "Clears the Microsoft Store cache. Fixes stuck downloads. Installed apps are kept.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQStoreReset"
+  },
+  "WPFToolboxRecycleBin": {
+    "Content": "Empty Recycle Bin",
+    "Description": "Permanently deletes everything in the Recycle Bin on all drives.",
+    "category": "1__Cleanup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQRecycleBin",
+    "Confirm": "Permanently delete everything in the Recycle Bin?\n\nThis cannot be undone."
+  },
+  "WPFToolboxNetworkTest": {
+    "Content": "Network & Speed Test",
+    "Description": "Tests the router, DNS, latency, packet loss and download speed. Downloads about 25 MB from Cloudflare.",
+    "category": "2__Network", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQNetworkTest"
+  },
+  "WPFToolboxFlushDns": {
+    "Content": "Flush DNS Cache",
+    "Description": "Clears cached DNS lookups.",
+    "category": "2__Network", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQFlushDns"
+  },
+  "WPFToolboxPorts": {
+    "Content": "Listening Ports",
+    "Description": "Lists the programs that accept network connections and which are reachable from other devices. Changes nothing.",
+    "category": "2__Network", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQListeningPorts"
+  },
+  "WPFToolboxBackupDrivers": {
+    "Content": "Back Up Drivers",
+    "Description": "Exports all third-party drivers to Documents\\MatzkeHQ Backups.",
+    "category": "3__Backup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQBackupDrivers"
+  },
+  "WPFToolboxBackupRegistry": {
+    "Content": "Back Up Registry",
+    "Description": "Exports the software, system and user settings hives to Documents\\MatzkeHQ Backups.",
+    "category": "3__Backup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQBackupRegistry"
+  },
+  "WPFToolboxBackupApps": {
+    "Content": "Save Installed App List",
+    "Description": "Saves a WinGet list of installed apps so another PC can install the same set.",
+    "category": "3__Backup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQBackupApps"
+  },
+  "WPFToolboxRestoreApps": {
+    "Content": "Install Apps From Saved List",
+    "Description": "Installs every app in a list made with Save Installed App List.",
+    "category": "3__Backup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQRestoreApps"
+  },
+  "WPFToolboxOpenBackups": {
+    "Content": "Open Backup Folder",
+    "Description": "Opens Documents\\MatzkeHQ Backups.",
+    "category": "3__Backup", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQOpenBackups"
+  },
+  "WPFToolboxWin11Debloat": {
+    "Content": "Win11Debloat by Raphire",
+    "Description": "Downloads and starts the latest Win11Debloat in its own window.",
+    "category": "4__Companion Tools", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQRunWin11Debloat",
+    "Confirm": "Download and run Win11Debloat as administrator?\n\nSource: https://debloat.raphi.re\nThis is a separate project by Raphire and runs in its own window."
+  },
+  "WPFToolboxRemoveAI": {
+    "Content": "RemoveWindowsAI by zoicware",
+    "Description": "Downloads and starts the latest RemoveWindowsAI in its own window, for deeper AI removal than the built-in tweaks.",
+    "category": "4__Companion Tools", "panel": "2", "Type": "Button",
+    "function": "Invoke-MHQRunRemoveWindowsAI",
+    "Confirm": "Download and run RemoveWindowsAI as administrator?\n\nSource: https://github.com/zoicware/RemoveWindowsAI\nThis is a separate project by zoicware. It removes protected Windows packages, which can be hard to undo."
+  }
+}

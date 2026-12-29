@@ -1,0 +1,299 @@
+{
+  "winhance": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Winhance",
+    "description": "Winhance is a Windows optimization and customization app with its own debloat and ISO tools.",
+    "link": "https://github.com/memstechtips/Winhance",
+    "winget": "memstechtips.Winhance",
+    "foss": false
+  },
+  "privacysexy": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "privacy.sexy",
+    "description": "privacy.sexy builds privacy and security scripts from hundreds of reviewed options.",
+    "link": "https://privacy.sexy/",
+    "winget": "undergroundwires.privacy.sexy",
+    "foss": true
+  },
+  "winscript": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "WinScript",
+    "description": "WinScript builds a custom Windows setup script for debloat, privacy, performance and apps.",
+    "link": "https://github.com/flick9000/winscript",
+    "winget": "flick9000.WinScript",
+    "foss": true
+  },
+  "shutup10": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "O&O ShutUp10++",
+    "description": "O&O ShutUp10++ is a free privacy settings tool for Windows.",
+    "link": "https://www.oo-software.com/en/shutup10",
+    "winget": "OO-Software.ShutUp10",
+    "foss": false
+  },
+  "bleachbit": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "BleachBit",
+    "description": "BleachBit frees disk space and clears traces left by apps and browsers.",
+    "link": "https://www.bleachbit.org/",
+    "winget": "BleachBit.BleachBit",
+    "foss": true
+  },
+  "flowlauncher": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Flow Launcher",
+    "description": "Flow Launcher is a fast app launcher and file search with plug-ins.",
+    "link": "https://www.flowlauncher.com/",
+    "winget": "Flow-Launcher.Flow-Launcher",
+    "foss": true
+  },
+  "veracrypt": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "VeraCrypt",
+    "description": "VeraCrypt encrypts drives, partitions and container files.",
+    "link": "https://veracrypt.io/",
+    "winget": "IDRIX.VeraCrypt",
+    "foss": true
+  },
+  "cryptomator": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Cryptomator",
+    "description": "Cryptomator encrypts files before they reach your cloud storage.",
+    "link": "https://cryptomator.org/",
+    "winget": "Cryptomator.Cryptomator",
+    "foss": true
+  },
+  "malwarebytes": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Malwarebytes",
+    "description": "Malwarebytes scans for and removes malware.",
+    "link": "https://www.malwarebytes.com/",
+    "winget": "Malwarebytes.Malwarebytes",
+    "foss": false
+  },
+  "adwcleaner": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "AdwCleaner",
+    "description": "AdwCleaner removes adware, toolbars and browser hijackers.",
+    "link": "https://www.malwarebytes.com/adwcleaner",
+    "winget": "Malwarebytes.AdwCleaner",
+    "foss": false
+  },
+  "kopiaui": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Kopia UI",
+    "description": "Kopia makes fast, encrypted, deduplicated backups to local or cloud storage.",
+    "link": "https://kopia.io/",
+    "winget": "Kopia.KopiaUI",
+    "foss": true
+  },
+  "duplicati": {
+    "category": "Utilities",
+    "choco": "na",
+    "content": "Duplicati",
+    "description": "Duplicati makes scheduled, encrypted backups to cloud and network storage.",
+    "link": "https://duplicati.com/",
+    "winget": "Duplicati.Duplicati",
+    "foss": true
+  },
+  "rclone": {
+    "category": "Pro Tools",
+    "choco": "na",
+    "content": "Rclone",
+    "description": "Rclone copies and syncs files with more than 70 cloud storage providers.",
+    "link": "https://rclone.org/",
+    "winget": "Rclone.Rclone",
+    "foss": true
+  },
+  "occt": {
+    "category": "Pro Tools",
+    "choco": "na",
+    "content": "OCCT",
+    "description": "OCCT stress tests the CPU, GPU, memory and power supply.",
+    "link": "https://www.ocbase.com/",
+    "winget": "OCBase.OCCT.Personal",
+    "foss": false
+  },
+  "sysinternals": {
+    "category": "Microsoft Tools",
+    "choco": "na",
+    "content": "Sysinternals Suite",
+    "description": "The full set of Sysinternals troubleshooting tools.",
+    "link": "https://learn.microsoft.com/sysinternals/",
+    "winget": "Microsoft.Sysinternals.Suite",
+    "foss": false
+  },
+  "devtoys": {
+    "category": "Development",
+    "choco": "na",
+    "content": "DevToys",
+    "description": "DevToys is an offline toolbox for formatting, encoding, hashing and converting data.",
+    "link": "https://devtoys.app/",
+    "winget": "DevToys-app.DevToys",
+    "foss": true
+  },
+  "ripgrep": {
+    "category": "Development",
+    "choco": "na",
+    "content": "ripgrep",
+    "description": "ripgrep searches file contents recursively at high speed.",
+    "link": "https://github.com/BurntSushi/ripgrep",
+    "winget": "BurntSushi.ripgrep.MSVC",
+    "foss": true
+  },
+  "fd": {
+    "category": "Development",
+    "choco": "na",
+    "content": "fd",
+    "description": "fd is a simple, fast alternative to find.",
+    "link": "https://github.com/sharkdp/fd",
+    "winget": "sharkdp.fd",
+    "foss": true
+  },
+  "bat": {
+    "category": "Development",
+    "choco": "na",
+    "content": "bat",
+    "description": "bat shows files with syntax highlighting and Git changes.",
+    "link": "https://github.com/sharkdp/bat",
+    "winget": "sharkdp.bat",
+    "foss": true
+  },
+  "fzf": {
+    "category": "Development",
+    "choco": "na",
+    "content": "fzf",
+    "description": "fzf is a command-line fuzzy finder.",
+    "link": "https://github.com/junegunn/fzf",
+    "winget": "junegunn.fzf",
+    "foss": true
+  },
+  "zoxide": {
+    "category": "Development",
+    "choco": "na",
+    "content": "zoxide",
+    "description": "zoxide is a cd command that learns the folders you use.",
+    "link": "https://github.com/ajeetdsouza/zoxide",
+    "winget": "ajeetdsouza.zoxide",
+    "foss": true
+  },
+  "fastfetch": {
+    "category": "Development",
+    "choco": "na",
+    "content": "Fastfetch",
+    "description": "Fastfetch prints system information in the terminal.",
+    "link": "https://github.com/fastfetch-cli/fastfetch",
+    "winget": "Fastfetch-cli.Fastfetch",
+    "foss": true
+  },
+  "kubectl": {
+    "category": "Development",
+    "choco": "na",
+    "content": "kubectl",
+    "description": "kubectl is the command-line tool for Kubernetes clusters.",
+    "link": "https://kubernetes.io/docs/reference/kubectl/",
+    "winget": "Kubernetes.kubectl",
+    "foss": true
+  },
+  "terraform": {
+    "category": "Development",
+    "choco": "na",
+    "content": "Terraform",
+    "description": "Terraform manages infrastructure as code.",
+    "link": "https://www.terraform.io/",
+    "winget": "Hashicorp.Terraform",
+    "foss": false
+  },
+  "awscli": {
+    "category": "Development",
+    "choco": "na",
+    "content": "AWS CLI",
+    "description": "The command-line tool for Amazon Web Services.",
+    "link": "https://aws.amazon.com/cli/",
+    "winget": "Amazon.AWSCLI",
+    "foss": true
+  },
+  "ollama": {
+    "category": "Development",
+    "choco": "na",
+    "content": "Ollama",
+    "description": "Ollama runs large language models locally.",
+    "link": "https://ollama.com/",
+    "winget": "Ollama.Ollama",
+    "foss": true
+  },
+  "lmstudio": {
+    "category": "Development",
+    "choco": "na",
+    "content": "LM Studio",
+    "description": "LM Studio is a desktop app for running language models locally.",
+    "link": "https://lmstudio.ai/",
+    "winget": "ElementLabs.LMStudio",
+    "foss": false
+  },
+  "ytdlp": {
+    "category": "Multimedia Tools",
+    "choco": "na",
+    "content": "yt-dlp",
+    "description": "yt-dlp is a command-line audio and video downloader.",
+    "link": "https://github.com/yt-dlp/yt-dlp",
+    "winget": "yt-dlp.yt-dlp",
+    "foss": true
+  },
+  "ffmpeg": {
+    "category": "Multimedia Tools",
+    "choco": "na",
+    "content": "FFmpeg",
+    "description": "FFmpeg converts, records and streams audio and video.",
+    "link": "https://ffmpeg.org/",
+    "winget": "Gyan.FFmpeg",
+    "foss": true
+  },
+  "bambustudio": {
+    "category": "Multimedia Tools",
+    "choco": "na",
+    "content": "Bambu Studio",
+    "description": "Bambu Studio is a 3D printing slicer for Bambu Lab and other printers.",
+    "link": "https://bambulab.com/en/download/studio",
+    "winget": "Bambulab.Bambustudio",
+    "foss": true
+  },
+  "prusaslicer": {
+    "category": "Multimedia Tools",
+    "choco": "na",
+    "content": "PrusaSlicer",
+    "description": "PrusaSlicer is a 3D printing slicer.",
+    "link": "https://www.prusa3d.com/prusaslicer/",
+    "winget": "Prusa3D.PrusaSlicer",
+    "foss": true
+  },
+  "logseq": {
+    "category": "Document",
+    "choco": "na",
+    "content": "Logseq",
+    "description": "Logseq is a local-first outliner for linked notes.",
+    "link": "https://logseq.com/",
+    "winget": "Logseq.Logseq",
+    "foss": true
+  },
+  "pdfarranger": {
+    "category": "Document",
+    "choco": "na",
+    "content": "PDF Arranger",
+    "description": "PDF Arranger merges, splits, rotates and reorders PDF pages.",
+    "link": "https://github.com/pdfarranger/pdfarranger",
+    "winget": "PDFArranger.PDFArranger",
+    "foss": true
+  }
+}

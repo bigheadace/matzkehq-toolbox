@@ -1,0 +1,1820 @@
+{
+  "WPFTweaksMHQSuggestions": {
+    "Content": "Tips, Suggestions & Promoted Apps - Disable",
+    "Description": "Turns off suggested apps, tips, account nags and silently installed promoted apps across Start, Settings and notifications.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-310093Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-338388Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SystemPaneSuggestionsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "Start_IrisRecommendations",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-338389Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SoftLandingEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-338393Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-353694Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-353696Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-353698Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\SystemSettings\\AccountNotifications",
+        "Name": "EnableAccountNotifications",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+        "Name": "ScoobeSystemSettingEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "ShowSyncProviderNotifications",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SilentInstalledAppsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "PreInstalledAppsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "OemPreInstalledAppsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings\\Windows.SystemToast.Suggested",
+        "Name": "Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Mobility",
+        "Name": "OptedIn",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "Start_AccountNotifications",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings\\Windows.SystemToast.BackupReminder",
+        "Name": "Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\CDP",
+        "Name": "EnablePromotionalAppsForShare",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "Name": "DisableCopilotPinScreen",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "Name": "DisableGetStarted",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+        "Name": "HideRecommendedPersonalizedSites",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQLockscreenTips": {
+    "Content": "Lock Screen Tips - Disable",
+    "Description": "Stops tips and promotions on the lock screen.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "SubscribedContent-338387Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "Name": "RotatingLockScreenOverlayEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQSettings365Ads": {
+    "Content": "Microsoft 365 Ads in Settings - Disable",
+    "Description": "Hides Microsoft 365 promotions on the Settings home page.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "Name": "DisableConsumerAccountStateContent",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQDesktopSpotlight": {
+    "Content": "Desktop Spotlight - Disable",
+    "Description": "Removes the Windows Spotlight option for desktop backgrounds.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+        "Name": "DisableSpotlightCollectionOnDesktop",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQFindMyDevice": {
+    "Content": "Find My Device - Disable",
+    "Description": "Stops this PC from reporting its location to Microsoft for Find My Device. Leave it on for laptops you may need to locate.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\FindMyDevice",
+        "Name": "AllowFindMyDevice",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQCloudSearch": {
+    "Content": "Cloud Content in Search - Disable",
+    "Description": "Keeps OneDrive, SharePoint and Outlook content out of Windows Search.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "minBuild": 16299,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "Name": "AllowCloudSearch",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQStartPhoneLink": {
+    "Content": "Phone Link in Start - Disable",
+    "Description": "Removes the Phone Link panel from the Start menu.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Start\\Companions\\Microsoft.YourPhone_8wekyb3d8bbwe",
+        "Name": "IsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQTelemetryTasks": {
+    "Content": "Telemetry Scheduled Tasks - Disable",
+    "Description": "Disables the Compatibility Appraiser, CEIP and disk diagnostic data collection tasks.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "InvokeScript": [
+      "$telemetryTasks = @(\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"Microsoft Compatibility Appraiser\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"Microsoft Compatibility Appraiser Exp\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"ProgramDataUpdater\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"StartupAppTask\"),\n    @(\"\\Microsoft\\Windows\\Customer Experience Improvement Program\\\", \"Consolidator\"),\n    @(\"\\Microsoft\\Windows\\Customer Experience Improvement Program\\\", \"UsbCeip\"),\n    @(\"\\Microsoft\\Windows\\DiskDiagnostic\\\", \"Microsoft-Windows-DiskDiagnosticDataCollector\"),\n    @(\"\\Microsoft\\Windows\\Autochk\\\", \"Proxy\")\n)\nforeach ($entry in $telemetryTasks) {\n    $task = Get-ScheduledTask -TaskPath $entry[0] -TaskName $entry[1] -ErrorAction SilentlyContinue\n    if ($task) { $task | Disable-ScheduledTask -ErrorAction Stop | Out-Null; Write-Host \"Disabled: $($entry[1])\" }\n}"
+    ],
+    "UndoScript": [
+      "$telemetryTasks = @(\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"Microsoft Compatibility Appraiser\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"Microsoft Compatibility Appraiser Exp\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"ProgramDataUpdater\"),\n    @(\"\\Microsoft\\Windows\\Application Experience\\\", \"StartupAppTask\"),\n    @(\"\\Microsoft\\Windows\\Customer Experience Improvement Program\\\", \"Consolidator\"),\n    @(\"\\Microsoft\\Windows\\Customer Experience Improvement Program\\\", \"UsbCeip\"),\n    @(\"\\Microsoft\\Windows\\DiskDiagnostic\\\", \"Microsoft-Windows-DiskDiagnosticDataCollector\"),\n    @(\"\\Microsoft\\Windows\\Autochk\\\", \"Proxy\")\n)\nforeach ($entry in $telemetryTasks) {\n    $task = Get-ScheduledTask -TaskPath $entry[0] -TaskName $entry[1] -ErrorAction SilentlyContinue\n    if ($task) { $task | Enable-ScheduledTask -ErrorAction Stop | Out-Null; Write-Host \"Enabled: $($entry[1])\" }\n}"
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQOfficeTelemetry": {
+    "Content": "Office Telemetry - Disable",
+    "Description": "Sets Microsoft Office diagnostic data to the lowest level through policy.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\office\\16.0\\common\\clienttelemetry",
+        "Name": "sendtelemetry",
+        "Value": "3",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\office\\16.0\\osm",
+        "Name": "enablelogging",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\office\\16.0\\osm",
+        "Name": "enableupload",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://learn.microsoft.com/deployoffice/privacy/manage-privacy-controls"
+  },
+  "WPFTweaksMHQDevTelemetry": {
+    "Content": ".NET & PowerShell CLI Telemetry - Disable",
+    "Description": "Sets the documented opt-out variables for the .NET CLI and PowerShell.",
+    "category": "Privacy & Ads",
+    "panel": "3",
+    "InvokeScript": [
+      "[Environment]::SetEnvironmentVariable('DOTNET_CLI_TELEMETRY_OPTOUT', '1', 'Machine')\n[Environment]::SetEnvironmentVariable('POWERSHELL_TELEMETRY_OPTOUT', '1', 'Machine')"
+    ],
+    "UndoScript": [
+      "[Environment]::SetEnvironmentVariable('DOTNET_CLI_TELEMETRY_OPTOUT', $null, 'Machine')\n[Environment]::SetEnvironmentVariable('POWERSHELL_TELEMETRY_OPTOUT', $null, 'Machine')"
+    ],
+    "link": "https://learn.microsoft.com/dotnet/core/tools/telemetry"
+  },
+  "WPFTweaksMHQCopilot": {
+    "Content": "Copilot - Disable",
+    "Description": "Turns off Windows Copilot through policy and removes its taskbar and context menu entries. The app itself stays installed.",
+    "category": "AI Features",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "ShowCopilotButton",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+        "Name": "TurnOffWindowsCopilot",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+        "Name": "TurnOffWindowsCopilot",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "CopilotPWAPin",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "TaskbarCompanion",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "ShowCopilotNudges",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Blocked",
+        "Name": "{CB3B0003-8088-4EDE-8769-8B354AB2FF8C}",
+        "Value": "",
+        "Type": "String",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQRecall": {
+    "Content": "Recall & Click to Do - Disable",
+    "Description": "Blocks Recall snapshots, AI data analysis and Click to Do through policy.",
+    "category": "AI Features",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "DisableAIDataAnalysis",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "DisableAIDataAnalysis",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "AllowRecallEnablement",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "TurnOffSavingSnapshots",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "DisableClickToDo",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "Name": "DisableClickToDo",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "RecallPin",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQAIService": {
+    "Content": "AI Fabric Service - Set to Manual",
+    "Description": "Stops the Windows AI Fabric service from starting automatically.",
+    "category": "AI Features",
+    "panel": "3",
+    "minBuild": 22621,
+    "service": [
+      {
+        "Name": "WSAIFabricSvc",
+        "StartupType": "Manual",
+        "OriginalType": "Automatic"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQInputInsights": {
+    "Content": "Typing Insights & Voice Activation - Disable",
+    "Description": "Stops typing insights collection and prevents apps from listening for a voice keyword.",
+    "category": "AI Features",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\input\\Settings",
+        "Name": "InsightsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Speech_OneCore\\Settings\\VoiceActivation\\UserPreferenceForAllApps",
+        "Name": "AgentActivationEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/zoicware/RemoveWindowsAI"
+  },
+  "WPFTweaksMHQPaintAI": {
+    "Content": "Paint AI - Disable",
+    "Description": "Turns off Cocreator, Generative Fill, Image Creator and the other AI tools in Paint.",
+    "category": "AI Features",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint",
+        "Name": "DisableCocreator",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint",
+        "Name": "DisableGenerativeFill",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint",
+        "Name": "DisableImageCreator",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint",
+        "Name": "DisableGenerativeErase",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint",
+        "Name": "DisableRemoveBackground",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQNotepadAI": {
+    "Content": "Notepad AI - Disable",
+    "Description": "Turns off the AI writing features in Notepad.",
+    "category": "AI Features",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\WindowsNotepad",
+        "Name": "DisableAIFeatures",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQOfficeCopilot": {
+    "Content": "Office Copilot - Disable",
+    "Description": "Turns off Copilot in Word, Excel, PowerPoint and OneNote.",
+    "category": "AI Features",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\Word\\Options",
+        "Name": "EnableCopilot",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\Excel\\Options",
+        "Name": "EnableCopilot",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\PowerPoint\\Options",
+        "Name": "Enable Copilot in Settings",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\OneNote\\Options\\Copilot",
+        "Name": "CopilotEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\OneNote\\Options\\Copilot",
+        "Name": "CopilotNotebooksEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\OneNote\\Options\\Copilot",
+        "Name": "CopilotSkittleEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQEdgeAI": {
+    "Content": "Edge AI Features - Disable",
+    "Description": "Turns off Copilot, the sidebar, AI themes and page-context sharing in Microsoft Edge through policy.",
+    "category": "Browsers",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "CopilotCDPPageContext",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "CopilotPageContext",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "HubsSidebarEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "Microsoft365CopilotChatIconEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "EdgeEntraCopilotPageContext",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "EdgeHistoryAISearchEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ComposeInlineEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "GenAILocalFoundationalModelSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "NewTabPageBingChatEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "BuiltInAIAPIsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "AIGenThemesEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ShareBrowsingHistoryWithCopilotSearchAllowed",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "CopilotCoworkToolActionsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "CopilotAddressBarSuggestionsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "CopilotNewTabPageEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "M365LinksAutoOpenCopilotEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "RemixAvailability",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "BlueprintGWAAvailability",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQEdgeAds": {
+    "Content": "Edge Ads & Suggestions - Disable",
+    "Description": "Turns off shopping, rewards, news feed, promotions and default-browser nags in Microsoft Edge.",
+    "category": "Browsers",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "NewTabPageContentEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "NewTabPageHideDefaultTopSites",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "EdgeShoppingAssistantEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "TabServicesEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "AlternateErrorPagesEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "UserFeedbackAllowed",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ShowRecommendationsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "WalletDonationEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "HideFirstRunExperience",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ShowMicrosoftRewards",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "DefaultBrowserSettingEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "DefaultBrowserSettingsCampaignEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "SpotlightExperiencesAndRecommendationsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ShowAcrobatSubscriptionButton",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "AddressBarTrendingSuggestEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "ShowPDFDefaultRecommendationsEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "MicrosoftEdgeInsiderPromotionEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQEdgeStartup": {
+    "Content": "Edge Startup Boost & Background Mode - Disable",
+    "Description": "Stops Microsoft Edge from preloading at sign-in or running after it is closed.",
+    "category": "Browsers",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "StartupBoostEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "Name": "BackgroundModeEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQChromeAI": {
+    "Content": "Chrome AI Features - Disable",
+    "Description": "Turns off Gemini and the other generative AI features in Google Chrome through policy.",
+    "category": "Browsers",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "AIModeSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "AutofillPredictionSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "ChromeSuggestionsSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "CreateThemesSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "DevToolsGenAiSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "FindAndFillWithGeminiSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "GeminiSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "GeminiSparkSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "GenAILocalFoundationalModelSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "HelpMeWriteSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "HistorySearchSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "SearchContentSharingSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "SmartTabSharingSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "TabCompareSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "ThirdPartyAiChatSettings",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Name": "VoiceTypingSettings",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQSMB1": {
+    "Content": "SMBv1 Server - Disable",
+    "Description": "Disables the obsolete SMBv1 file sharing protocol used by WannaCry-style worms. Very old network devices may need it. Takes effect after a restart.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+        "Name": "SMB1",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://learn.microsoft.com/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3"
+  },
+  "WPFTweaksMHQLLMNR": {
+    "Content": "LLMNR - Disable",
+    "Description": "Disables multicast name resolution, a common way to capture password hashes on shared networks.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient",
+        "Name": "EnableMulticast",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://learn.microsoft.com/windows/client-management/mdm/policy-csp-admx-dnsclient"
+  },
+  "WPFTweaksMHQLSAProtection": {
+    "Content": "LSA Protection - Enable",
+    "Description": "Runs the credential process as a protected process without a UEFI lock, so it can be undone. Old smart card or VPN plug-ins may stop loading. Takes effect after a restart.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "minBuild": 22621,
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+        "Name": "RunAsPPL",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://learn.microsoft.com/windows-server/security/credentials-protection-and-management/configuring-additional-lsa-protection"
+  },
+  "WPFTweaksMHQAutorun": {
+    "Content": "AutoPlay & AutoRun - Disable",
+    "Description": "Stops USB drives and discs from launching anything automatically.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\AutoplayHandlers",
+        "Name": "DisableAutoplay",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "0"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "Name": "NoDriveTypeAutoRun",
+        "Value": "255",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFTweaksMHQRemoteAssistance": {
+    "Content": "Remote Assistance - Disable",
+    "Description": "Blocks Remote Assistance connections to this PC. Quick Assist and Remote Desktop are not affected.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Remote Assistance",
+        "Name": "fAllowToGetHelp",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://learn.microsoft.com/windows/client-management/mdm/policy-csp-remoteassistance"
+  },
+  "WPFTweaksMHQDefenderPUA": {
+    "Content": "Defender Unwanted App Blocking - Enable",
+    "Description": "Makes Microsoft Defender block adware, bundlers and other potentially unwanted apps.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "InvokeScript": [
+      "Set-MpPreference -PUAProtection Enabled -ErrorAction Stop\nWrite-Host 'Defender preference updated: -PUAProtection Enabled'"
+    ],
+    "UndoScript": [
+      "Set-MpPreference -PUAProtection Disabled -ErrorAction Stop\nWrite-Host 'Defender preference updated: -PUAProtection Disabled'"
+    ],
+    "link": "https://learn.microsoft.com/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus"
+  },
+  "WPFTweaksMHQDefenderNetwork": {
+    "Content": "Defender Network Protection - Enable",
+    "Description": "Makes Microsoft Defender block connections to known malicious sites from any app.",
+    "category": "Security Hardening",
+    "panel": "3",
+    "InvokeScript": [
+      "Set-MpPreference -EnableNetworkProtection Enabled -ErrorAction Stop\nWrite-Host 'Defender preference updated: -EnableNetworkProtection Enabled'"
+    ],
+    "UndoScript": [
+      "Set-MpPreference -EnableNetworkProtection Disabled -ErrorAction Stop\nWrite-Host 'Defender preference updated: -EnableNetworkProtection Disabled'"
+    ],
+    "link": "https://learn.microsoft.com/defender-endpoint/network-protection"
+  },
+  "WPFTweaksMHQDVR": {
+    "Content": "Game DVR Background Recording - Disable",
+    "Description": "Turns off background game capture to free up GPU and disk time.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\System\\GameConfigStore",
+        "Name": "GameDVR_Enabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+        "Name": "AppCaptureEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR",
+        "Name": "AllowGameDVR",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQGameBarIntegration": {
+    "Content": "Game Bar on Controller Button - Disable",
+    "Description": "Stops the controller guide button from opening Xbox Game Bar.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\SOFTWARE\\Microsoft\\GameBar",
+        "Name": "UseNexusForGameBarEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQHAGS": {
+    "Content": "Hardware GPU Scheduling - Enable",
+    "Description": "Lets supported GPUs manage their own video memory. Needed for DLSS Frame Generation. Takes effect after a restart.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+        "Name": "HwSchMode",
+        "Value": "2",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFTweaksMHQPowerThrottling": {
+    "Content": "Power Throttling - Disable",
+    "Description": "Stops Windows from slowing background apps to save power. Costs battery life on laptops.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerThrottling",
+        "Name": "PowerThrottlingOff",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://learn.microsoft.com/windows/client-management/mdm/policy-csp-admx-power"
+  },
+  "WPFTweaksMHQFastStartup": {
+    "Content": "Fast Startup - Disable",
+    "Description": "Makes Windows power off completely instead of saving part of the session to disk. Fixes many driver, dual-boot and Wake-on-LAN problems.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+        "Name": "HiberbootEnabled",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQStartupDelay": {
+    "Content": "Startup App Delay - Disable",
+    "Description": "Removes the wait before startup apps launch at sign-in.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+        "Name": "Startupdelayinmsec",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+        "Name": "WaitForIdleState",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQMenuDelay": {
+    "Content": "Menu Show Delay - Reduce",
+    "Description": "Opens menus after 50 ms instead of 400 ms. Applies at the next sign-in.",
+    "category": "Gaming & Performance",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Control Panel\\Desktop",
+        "Name": "MenuShowDelay",
+        "Value": "50",
+        "Type": "String",
+        "OriginalValue": "400"
+      }
+    ],
+    "link": "https://learn.microsoft.com/previous-versions/windows/it-pro/windows-2000-server/cc957578(v=technet.10)"
+  },
+  "WPFTweaksMHQUpdateASAP": {
+    "Content": "Get Updates as Soon as Available - Disable",
+    "Description": "Opts out of receiving preview features and non-security updates early.",
+    "category": "Windows Update Extras",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+        "Name": "IsContinuousInnovationOptedIn",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQPreventUpdateAutoReboot": {
+    "Content": "Automatic Restart While Signed In - Disable",
+    "Description": "Stops Windows Update from restarting the PC while someone is signed in.",
+    "category": "Windows Update Extras",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "Name": "NoAutoRebootWithLoggedOnUsers",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "Name": "AUOptions",
+        "Value": "4",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQDriverUpdates": {
+    "Content": "Driver Updates via Windows Update - Disable",
+    "Description": "Keeps Windows Update from installing or replacing drivers.",
+    "category": "Windows Update Extras",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+        "Name": "ExcludeWUDriversInQualityUpdate",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DriverSearching",
+        "Name": "SearchOrderConfig",
+        "Value": "3",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\WindowsUpdate\\UpdatePolicy\\PolicyState",
+        "Name": "ExcludeWUDrivers",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "0"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQLastActiveClick": {
+    "Content": "Taskbar Click Opens Last Window - Enable",
+    "Description": "Clicking a taskbar app opens its last active window instead of thumbnails.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "LastActiveClick",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQHideOnedrive": {
+    "Content": "OneDrive in File Explorer - Hide",
+    "Description": "Hides OneDrive from the navigation pane without removing it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Classes\\CLSID\\{018D5C66-4533-4307-9B53-224DE2ED1FE6}",
+        "Name": "System.IsPinnedToNameSpaceTree",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQTransparency": {
+    "Content": "Transparency Effects - Disable",
+    "Description": "Turns off acrylic and transparency effects.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+        "Name": "EnableTransparency",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQSnapLayouts": {
+    "Content": "Snap Layout Popups - Disable",
+    "Description": "Hides the snap layout popups on the maximize button and at the top of the screen.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "EnableSnapBar",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "EnableSnapAssistFlyout",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQSnapAssist": {
+    "Content": "Snap Assist Suggestions - Disable",
+    "Description": "Stops Windows from suggesting what to snap next to a window.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "SnapAssist",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQExplorerPreloading": {
+    "Content": "File Explorer Preloading - Disable",
+    "Description": "Stops File Explorer from being preloaded in the background.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 26100,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "ShouldPrelaunchFileExplorer",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQAddFoldersToThisPC": {
+    "Content": "User Folders in This PC - Show",
+    "Description": "Shows Desktop, Documents, Downloads, Music, Pictures and Videos under This PC.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{d3162b92-9365-467a-956b-92703aca08af}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{d3162b92-9365-467a-956b-92703aca08af}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{088e3905-0323-4b02-9826-5d99428e115f}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{088e3905-0323-4b02-9826-5d99428e115f}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{3dfdf296-dbec-4fb4-81d1-6a3438bcf4de}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{1CF1260C-4DD0-4ebb-811F-33C572699FDE}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{3dfdf296-dbec-4fb4-81d1-6a3438bcf4de}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{24ad3ad4-a569-4530-98e1-ab02f9417aa8}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{24ad3ad4-a569-4530-98e1-ab02f9417aa8}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{f86fa3ab-70d2-4fc7-9c99-fcbf05467f3a}",
+        "Name": "HideIfEnabled",
+        "Value": "<RemoveEntry>",
+        "Type": "DWord",
+        "OriginalValue": "36354489"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\MyComputer\\NameSpace\\{f86fa3ab-70d2-4fc7-9c99-fcbf05467f3a}",
+        "Name": "HiddenByDefault",
+        "Value": "0",
+        "Type": "DWord",
+        "OriginalValue": "1"
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQDuplicateDrives": {
+    "Content": "Duplicate Removable Drives - Hide",
+    "Description": "Shows USB drives once in the navigation pane instead of twice.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "InvokeScript": [
+      "if (Test-Path -LiteralPath 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Desktop\\NameSpace\\DelegateFolders\\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}') { Remove-Item -LiteralPath 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Desktop\\NameSpace\\DelegateFolders\\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}' -Force -ErrorAction Stop }"
+    ],
+    "UndoScript": [
+      "if (-not (Test-Path -LiteralPath 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Desktop\\NameSpace\\DelegateFolders\\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}')) { New-Item -Path 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Desktop\\NameSpace\\DelegateFolders\\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}' -Value 'Removable Drives' -Force -ErrorAction Stop | Out-Null }"
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFTweaksMHQCompactView": {
+    "Content": "File Explorer Compact View - Enable",
+    "Description": "Reduces the space between files and folders.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "minBuild": 22000,
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "UseCompactMode",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "0"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFTweaksMHQClockSeconds": {
+    "Content": "Seconds in Taskbar Clock - Show",
+    "Description": "Shows seconds in the taskbar clock.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "ShowSecondsInSystemClock",
+        "Value": "1",
+        "Type": "DWord",
+        "OriginalValue": "0"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFTweaksMHQShortcutSuffix": {
+    "Content": "\"- Shortcut\" Suffix - Disable",
+    "Description": "Stops Windows from adding \"- Shortcut\" to new shortcuts.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\NamingTemplates",
+        "Name": "ShortcutNameTemplate",
+        "Value": "%s.lnk",
+        "Type": "String",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFTweaksMHQWallpaperQuality": {
+    "Content": "Wallpaper JPEG Compression - Disable",
+    "Description": "Keeps JPEG wallpapers at full quality. Applies the next time a wallpaper is set.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "registry": [
+      {
+        "Path": "HKCU:\\Control Panel\\Desktop",
+        "Name": "JPEGImportQuality",
+        "Value": "100",
+        "Type": "DWord",
+        "OriginalValue": "<RemoveEntry>"
+      }
+    ],
+    "link": "https://github.com/farag2/Sophia-Script-for-Windows"
+  },
+  "WPFMHQSearchMode": {
+    "Content": "Taskbar Search",
+    "Description": "How search appears on the taskbar. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "Search box|Icon and label|Icon only|Hidden",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+        "Name": "SearchboxTaskbarMode",
+        "Type": "DWord",
+        "DefaultValue": "2",
+        "Values": {
+          "Search box": "2",
+          "Icon and label": "3",
+          "Icon only": "1",
+          "Hidden": "0"
+        }
+      }
+    ],
+    "minBuild": 22000,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQCombine": {
+    "Content": "Combine Taskbar Buttons",
+    "Description": "When taskbar buttons are grouped. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "Always|When full|Never",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "TaskbarGlomLevel",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "Always": "0",
+          "When full": "1",
+          "Never": "2"
+        }
+      }
+    ],
+    "minBuild": 22000,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQCombineMulti": {
+    "Content": "Combine (Other Displays)",
+    "Description": "When buttons are grouped on other displays. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "Always|When full|Never",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "MMTaskbarGlomLevel",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "Always": "0",
+          "When full": "1",
+          "Never": "2"
+        }
+      }
+    ],
+    "minBuild": 22000,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQMultiMode": {
+    "Content": "Multi-Display Apps",
+    "Description": "Where taskbar apps are shown with several displays. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "All taskbars|Main and active|Active only",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "MMTaskbarMode",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "All taskbars": "0",
+          "Main and active": "1",
+          "Active only": "2"
+        }
+      }
+    ],
+    "minBuild": 22000,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQLaunchTo": {
+    "Content": "Explorer Opens To",
+    "Description": "The folder File Explorer opens with. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "Home|This PC|Downloads|OneDrive",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "LaunchTo",
+        "Type": "DWord",
+        "DefaultValue": "2",
+        "Values": {
+          "Home": "2",
+          "This PC": "1",
+          "Downloads": "3",
+          "OneDrive": "4"
+        }
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQAltTab": {
+    "Content": "Browser Tabs in Alt+Tab",
+    "Description": "How many Edge tabs appear in Alt+Tab. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "None|3 tabs|5 tabs|20 tabs",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "Name": "MultiTaskingAltTabFilter",
+        "Type": "DWord",
+        "DefaultValue": "3",
+        "Values": {
+          "None": "3",
+          "3 tabs": "2",
+          "5 tabs": "1",
+          "20 tabs": "0"
+        }
+      }
+    ],
+    "minBuild": 22000,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQDriveLetters": {
+    "Content": "Drive Letters",
+    "Description": "Where drive letters are shown. Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "After name|Before name|Network first|Hidden",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+        "Name": "ShowDriveLettersFirst",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "After name": "0",
+          "Before name": "4",
+          "Network first": "1",
+          "Hidden": "2"
+        }
+      }
+    ],
+    "link": "https://github.com/Raphire/Win11Debloat"
+  },
+  "WPFMHQAllApps": {
+    "Content": "Start Menu All Apps",
+    "Description": "Layout of the All apps list (25H2 and later). Applies immediately; restart Explorer from the Toolbox tab to see it.",
+    "category": "Explorer & Taskbar",
+    "panel": "3",
+    "Type": "Combobox",
+    "ComboItems": "Category|Grid|List|Hidden",
+    "registry": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Start",
+        "Name": "AllAppsViewMode",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "Category": "0",
+          "Grid": "1",
+          "List": "2",
+          "Hidden": "0"
+        }
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "Name": "NoStartMenuMorePrograms",
+        "Type": "DWord",
+        "DefaultValue": "0",
+        "Values": {
+          "Category": "<RemoveEntry>",
+          "Grid": "<RemoveEntry>",
+          "List": "<RemoveEntry>",
+          "Hidden": "1"
+        }
+      }
+    ],
+    "minBuild": 26200,
+    "link": "https://github.com/Raphire/Win11Debloat"
+  }
+}

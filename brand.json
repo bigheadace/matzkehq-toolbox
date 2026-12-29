@@ -1,0 +1,9 @@
+{
+  "Name": "MatzkeHQ Toolbox",
+  "Tagline": "One toolbox for every Windows PC",
+  "LaunchUrl": "https://matzkehq.com/win",
+  "SiteUrl": "https://matzkehq.com",
+  "RepoUrl": "https://github.com/bigheadace/matzkehq-toolbox",
+  "DataFolder": "MatzkeHQ",
+  "ScriptName": "matzkehq.ps1"
+}

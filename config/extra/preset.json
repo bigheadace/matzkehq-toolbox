@@ -1,0 +1,60 @@
+{
+  "Privacy": [
+    "WPFTweaksRestorePoint",
+    "WPFTweaksActivity",
+    "WPFTweaksConsumerFeatures",
+    "WPFTweaksTelemetry",
+    "WPFTweaksLocation",
+    "WPFTweaksDeliveryOptimization",
+    "WPFTweaksDisableStoreSearch",
+    "WPFTweaksMHQSuggestions",
+    "WPFTweaksMHQLockscreenTips",
+    "WPFTweaksMHQSettings365Ads",
+    "WPFTweaksMHQCloudSearch",
+    "WPFTweaksMHQTelemetryTasks",
+    "WPFTweaksMHQOfficeTelemetry",
+    "WPFTweaksMHQDevTelemetry",
+    "WPFTweaksMHQCopilot",
+    "WPFTweaksMHQRecall",
+    "WPFTweaksMHQInputInsights",
+    "WPFTweaksMHQEdgeAI",
+    "WPFTweaksMHQEdgeAds",
+    "WPFTweaksMHQChromeAI"
+  ],
+  "Gaming": [
+    "WPFTweaksRestorePoint",
+    "WPFTweaksConsumerFeatures",
+    "WPFTweaksDeliveryOptimization",
+    "WPFTweaksDeleteTempFiles",
+    "WPFTweaksEndTaskOnTaskbar",
+    "WPFTweaksMHQDVR",
+    "WPFTweaksMHQGameBarIntegration",
+    "WPFTweaksMHQHAGS",
+    "WPFTweaksMHQPowerThrottling",
+    "WPFTweaksMHQStartupDelay",
+    "WPFTweaksMHQEdgeStartup",
+    "WPFTweaksMHQPreventUpdateAutoReboot"
+  ],
+  "Security": [
+    "WPFTweaksRestorePoint",
+    "WPFTweaksWPBT",
+    "WPFTweaksMHQSMB1",
+    "WPFTweaksMHQLLMNR",
+    "WPFTweaksMHQLSAProtection",
+    "WPFTweaksMHQAutorun",
+    "WPFTweaksMHQRemoteAssistance",
+    "WPFTweaksMHQDefenderPUA",
+    "WPFTweaksMHQDefenderNetwork"
+  ],
+  "Developer": [
+    "WPFTweaksRestorePoint",
+    "WPFTweaksEndTaskOnTaskbar",
+    "WPFTweaksTelemetry",
+    "WPFTweaksDisableExplorerAutoDiscovery",
+    "WPFTweaksMHQDevTelemetry",
+    "WPFTweaksMHQSuggestions",
+    "WPFTweaksMHQPreventUpdateAutoReboot",
+    "WPFTweaksMHQShortcutSuffix",
+    "WPFTweaksMHQLastActiveClick"
+  ]
+}
